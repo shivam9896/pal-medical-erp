@@ -1,0 +1,5 @@
+import React, { useState, useEffect } from 'react';
+import { Package, FileSpreadsheet, Stethoscope, AlertTriangle, Users, CreditCard, FileText, CheckCircle, AlertCircle, Plus, Search, Trash2, Printer, Share2, Upload, Home, Sparkles, ShieldAlert, BookOpen, LogOut } from 'lucide-react';
+
+const MOCK_MEDICINES = [
+  { id: 'm1', name: 'Augmentin 625 Duo Tablet', batch: 'AUG9082', expiry: '2028-11-15', stock: 120, packSize: 10, mrp: 204.0, rate: 165.0, gst: 12, hsn: '30041090', schedule: 'H1', rack: 'A-12', dist: 'Roshan—
